@@ -4,7 +4,7 @@ If an authenticated user with rol "Student" tries to delete a base concept map t
 The request must provide the following fields:
 * Concept Map id: This parameter is passed by URL.
 
-| URL  | /api/cpt-map/concept_map_id  |
+| URL  | /api/cpt-map/<concept_map_id>  |
 |---|---|
 |Method|`DELETE`|
 |URL Params   |`concept_map_id`|
