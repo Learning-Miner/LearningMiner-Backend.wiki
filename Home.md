@@ -4,8 +4,8 @@ This wiki shows the documentation of the endpoints that the LearningMiner Backen
 The back-end is implemented as a [REST API](https://en.wikipedia.org/wiki/Representational_state_transfer). 
 
 ### Sign-up and Log-in
-* [Sign-up endpoint](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Sign-up-endpoint)
-* [Log-in endpoint](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Log-in-endpoint)
+* [Sign-up](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Sign-up-endpoint)
+* [Log-in](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Log-in-endpoint)
 
 ### Concept map creation, edition, deletion and retrieval
 * [Create Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Create-Concept-map)
