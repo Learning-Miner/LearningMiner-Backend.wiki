@@ -8,3 +8,4 @@ The back-end is implemented as a REST API.
 * [Log-in endpoint](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Log-in-endpoint)
 
 ### Concept map creation, edition, deletion and retrieval
+* [Create Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Create-Concept-map)
