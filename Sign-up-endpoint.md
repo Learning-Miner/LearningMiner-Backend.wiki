@@ -13,7 +13,7 @@ The table below details how to use the endpoint:
 |---|---|
 |HTTP Method|`POST`|
 |URL Params   |None|
-|Data Params   |<pre lang="json">{<br>  "email": [string],<br>  "password": [alphanumeric],<br>  "rol": [ string ]<br>}</pre>|
+|Data Params   |<pre lang="json">{<br>"email": [string],<br>"password": [alphanumeric],<br>"rol": [ string ]<br>}</pre>|
 |Success Response <br> Code: 201 |  <pre lang ="json">{"id":[id_of_created_user]}</pre>|
 |Error Response <br> Code: 400  | <pre lang = "json">{"message": "User with given email address already exists"}</pre>   |
 |Error Response <br> Code: 400  | <pre lang = "json">{"message": "Request is missing required fields"}</pre>  |
