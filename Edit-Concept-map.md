@@ -9,7 +9,7 @@ The request must provide the following fields:
 ### CAUTION
 An empty concepts or propositions array, currently deletes ALL previous information of the concept map.
 
-| URL  | /api/cpt-map/concept_map_id  |
+| URL  | /api/cpt-map/<concept_map_id>  |
 |---|---|
 |Method|`PUT`|
 |URL Params   |`concept_map_id`|
