@@ -9,3 +9,4 @@ The back-end is implemented as a REST API.
 
 ### Concept map creation, edition, deletion and retrieval
 * [Create Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Create-Concept-map)
+* [Retrieve Concept maps](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Retrieve-User%C2%B4s-Concept-Maps)
