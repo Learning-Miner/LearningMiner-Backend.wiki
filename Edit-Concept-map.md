@@ -13,7 +13,7 @@ An empty concepts or propositions array, currently deletes ALL previous informat
 |---|---|
 |Method|`PUT`|
 |URL Params   |`concept_map_id`|
-|Data Params   |<pre lang="json">{<br>"concepts": [array],<br>  "proposiitons": [array]}</pre>|
+|Data Params   |<pre lang="json">{<br>"concepts": [array],<br>  "propositons": [array]}</pre>|
 |Success Response <br> Code: 204 |  None|
 |Error Response <br> Code: 400  | <pre lang = "json">{"Error": "Invalid ConceptMap id"}</pre>  |
 |Error Response <br> Code: 401  | <pre lang = "json">{"Error": "Student cannot access base concept map"}</pre>  |
