@@ -11,7 +11,7 @@ The body of the request must provide the following fields:
 |---|---|
 |Method|`POST`|
 |URL Params   |None|
-|Data Params   |<pre lang="json">{<br>  "isBase": [boolean],<br>  "title": [string],<br>  "concepts": [array],<br>  "proposiitons": [array]}</pre>|
+|Data Params   |<pre lang="json">{<br>  "isBase": [boolean],<br>  "title": [string],<br>  "concepts": [array],<br>  "propositons": [array]}</pre>|
 |Success Response <br> Code: 201 |  <pre lang ="json">{"id":[id_of_created_cm]}</pre>|
 |Error Response <br> Code: 400  | <pre lang = "json">{"Error": "Request is missing required fields"}</pre>  |
 |Error Response <br> Code: 400  | <pre lang = "json">{"Error": "Invalid field"}</pre>  |
