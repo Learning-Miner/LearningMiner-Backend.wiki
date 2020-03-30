@@ -15,6 +15,6 @@ The back-end is implemented as a [REST API](https://en.wikipedia.org/wiki/Repres
 * [Load Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Load-Concept-Map)
 
 ### Report generation and retrieval
-* [Create Reports]
+* [Create Reports](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Create-Reports)
 * [Get group or individual reports]
 * [Get student´s reports]
