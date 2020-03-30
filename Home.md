@@ -13,3 +13,8 @@ The back-end is implemented as a [REST API](https://en.wikipedia.org/wiki/Repres
 * [Edit Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Edit-Concept-map)
 * [Delete Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Delete-Concept-Map)
 * [Load Concept map](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Load-Concept-Map)
+
+### Report generation and retrieval
+* [Create Reports]
+* [Get group or individual reports]
+* [Get student´s reports]
