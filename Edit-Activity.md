@@ -15,7 +15,7 @@ An empty key_concepts array, deletes ALL previous information of this field.
 |---|---|
 |Method|`PUT`|
 |URL Params   |actId|
-|Data Params   |<pre lang="json">{<br>  "isClosed": [boolean],<br>  "title": [string],<br>  "dateClose": [string], <br> "key_concepts" [array]}</pre>|
+|Data Params   |<pre lang="json">{ <br>  "isClosed": [boolean],<br>  "title": [string],<br> "dateClose": [string], <br> "key_concepts" [array]}</pre>|
 |Success Response <br> Code: 204 |  None|
 |Error Response <br> Code: 400  | <pre lang = "json">{"Error": "Invalid field"}</pre>  |
 |Error Response <br> Code: 401  | <pre lang= "json"> {"Error": "User is not authorized to edit this activity"} </pre> |
