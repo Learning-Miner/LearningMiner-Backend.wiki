@@ -6,7 +6,7 @@ The body of the request must provide the following fields.
 * Query: Specifies whether the requests is for group or individual report. 
 * Student id: The id of the student which report is requested. (Only in the case of requesting for an individual report)
 
-| URL  | /api/reports/retrieve/<baseId>  |
+| URL  | /api/reports/retrieve/baseId  |
 |---|---|
 |Method|`POST`|
 |URL Params   |baseId|
