@@ -20,7 +20,7 @@ The back-end is implemented as a [REST API](https://en.wikipedia.org/wiki/Repres
 * [Get student´s names](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Get-students-list)
 
 ### Activities functionality
-* [Create Activity]()
-* [Filter Activity]()
-* [Edit Activity]()
-* [Retrieve Activity]()
+* [Create Activity](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Create-Activity)
+* [Filter Activity](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Filter-Activity)
+* [Edit Activity](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Edit-Activity)
+* [Retrieve Activity](https://github.com/Learning-Miner/LearningMiner-Backend/wiki/Retrieve-Activity)
